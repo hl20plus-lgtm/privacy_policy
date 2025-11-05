@@ -1,0 +1,120 @@
+Privacy Policy
+Effective Date: June 23, 2025
+Last Updated: June 23, 2025
+1. Introduction
+This Privacy Policy describes how this personal Facebook application ("the App") collects, uses, and shares information when used to create and post animal-related content to Instagram through n8n automation workflows. This application is for personal use only and is not intended for public distribution.
+2. Information We Collect
+2.1 Information You Provide
+
+Facebook Account Information: Basic profile information (name, email, profile picture) accessed through Facebook's API for personal account authentication.
+Instagram Account Information: Posting permissions for the connected personal Instagram account to share animal content.
+n8n Workflow Configuration: Automation settings and triggers configured in n8n workflows for content posting.
+
+2.2 Information We Collect Automatically
+
+Usage Data: How you interact with the App, including features used and time spent.
+Device Information: Device type, operating system, browser information, and IP address.
+Log Data: Server logs including access times, pages viewed, and technical errors.
+
+2.3 Third-Party Information
+
+Animal Content: We source animal images, videos, and information from publicly available APIs and databases.
+Social Media Data: Public information from connected social media platforms as necessary for posting functionality.
+
+3. How We Use Your Information
+Information is used to:
+
+Provide Core Functionality: Create and post animal-related content to the personal Instagram account through n8n automation
+Maintain Workflows: Support n8n integration and automated posting schedules
+Personal Use Only: All functionality is limited to personal account management and content creation
+
+4. Information Sharing and Disclosure
+4.1 Information Sharing:
+
+Social Media Platforms: Limited interaction with Facebook and Instagram APIs for personal account posting functionality only
+n8n Platform: Workflow data processed through n8n automation platform
+No Third-Party Sharing: No personal information is shared with external parties for marketing or commercial purposes
+Legal Requirements: Information may be disclosed only when required by law
+
+4.2 Personal Use Limitation:
+This application is designed for personal use only and does not collect, store, or share data with other users or commercial entities.
+5. Data Security
+We implement industry-standard security measures including:
+
+Encryption of data in transit and at rest
+Regular security audits and updates
+Limited access controls for staff
+Secure authentication protocols
+
+However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.
+6. Data Retention
+
+Active Users: We retain your information while your account is active and the App is connected
+Inactive Users: Data is deleted within 90 days of account disconnection or App removal
+Legal Requirements: Some data may be retained longer if required by law
+
+7. Your Rights and Choices
+7.1 You Can:
+
+Access: Request a copy of your personal data we hold
+Update: Modify your account information and preferences
+Delete: Request deletion of your account and associated data
+Disconnect: Revoke App permissions through Facebook/Instagram settings
+Opt-out: Disable specific features or data collection practices
+
+7.2 How to Exercise Rights:
+Contact us at [privacy@yourapp.com] with your request. We will respond within 30 days.
+8. Third-Party Services
+Our App integrates with:
+
+Facebook Platform: Subject to Facebook's Data Policy
+Instagram API: Subject to Instagram's Privacy Policy
+Content APIs: Various animal content providers with their own privacy policies
+
+We recommend reviewing the privacy policies of these third-party services.
+9. International Data Transfers
+Your information may be transferred to and processed in countries other than your own. We ensure appropriate safeguards are in place for international transfers, including:
+
+Standard contractual clauses
+Adequacy decisions
+Other legally recognized transfer mechanisms
+
+10. Children's Privacy
+Our App is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected such information, we will delete it promptly.
+11. Changes to This Policy
+We may update this Privacy Policy periodically. We will:
+
+Notify users of material changes via email or App notification
+Post the updated policy with a new effective date
+Provide 30 days notice before significant changes take effect
+
+12. Contact Information
+This is a personal application for individual use. For any concerns regarding this privacy policy, the application can be disconnected at any time through Facebook and Instagram account settings.
+13. Platform-Specific Information
+Facebook Integration
+
+Uses Facebook Login API with minimal permissions for personal account access only
+No posting to Facebook - only used for authentication
+Integration limited to personal use through n8n workflows
+
+Instagram Integration
+
+Uses Instagram Basic Display API and Instagram Graph API for personal account posting
+Automated posts made through n8n workflows with personal authorization
+Full control maintained over personal Instagram account
+
+14. Cookie Policy
+We use cookies and similar technologies to:
+
+Remember your preferences and settings
+Analyze App performance and usage
+Provide personalized experiences
+
+You can control cookie preferences through your browser settings.
+15. Compliance
+This Privacy Policy complies with applicable privacy laws including:
+
+General Data Protection Regulation (GDPR)
+California Consumer Privacy Act (CCPA)
+Children's Online Privacy Protection Act (COPPA)
+Other applicable regional privacy laws
