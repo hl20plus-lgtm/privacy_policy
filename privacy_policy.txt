@@ -1,8 +1,9 @@
 Privacy Policy
-Effective Date: June 23, 2025
-Last Updated: June 23, 2025
+Effective Date: November 5, 2025
+Last Updated: November 5, 2025
+
 1. Introduction
-This Privacy Policy describes how this personal Facebook application ("the App") collects, uses, and shares information when used to create and post animal-related content to Instagram through n8n automation workflows. This application is for personal use only and is not intended for public distribution.
+This Privacy Policy describes how this personal Facebook application ("the App") collects, uses, and shares information when used to create and post cooking-related content to Instagram and facebook through n8n automation workflows. This application is for personal use only and is not intended for public distribution.
 2. Information We Collect
 2.1 Information You Provide
 
@@ -18,7 +19,7 @@ Log Data: Server logs including access times, pages viewed, and technical errors
 
 2.3 Third-Party Information
 
-Animal Content: We source animal images, videos, and information from publicly available APIs and databases.
+Cooking Content: We source kitchen and cooking images, videos, and information from publicly available APIs and databases.
 Social Media Data: Public information from connected social media platforms as necessary for posting functionality.
 
 3. How We Use Your Information
@@ -63,7 +64,7 @@ Disconnect: Revoke App permissions through Facebook/Instagram settings
 Opt-out: Disable specific features or data collection practices
 
 7.2 How to Exercise Rights:
-Contact us at [privacy@yourapp.com] with your request. We will respond within 30 days.
+Contact us at hl20plus@gmail.com with your request. We will respond within 30 days.
 8. Third-Party Services
 Our App integrates with:
 
